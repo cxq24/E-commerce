@@ -1,0 +1,27 @@
+{
+  "mode": "live",
+  "candidates": [
+    {
+      "title": "",
+      "shop": "",
+      "url": "https://detail.1688.com/offer/REPLACE_WITH_REAL_ID.html",
+      "spec": "",
+      "unit": "件",
+      "available": true,
+      "specStatus": "unknown",
+      "unitPrice": null,
+      "shipping": null,
+      "moq": null,
+      "reviewRate": null,
+      "reviewCount": null,
+      "sales": null,
+      "dispatchDays": null,
+      "evidence": {
+        "spec": "", "price": "", "shipping": "", "moq": "",
+        "review": "", "sales": "", "dispatch": ""
+      },
+      "activity": {"status":"unknown","startsAt":"","benefit":"","conditions":"","evidence":""},
+      "reply": ""
+    }
+  ]
+}
