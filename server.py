@@ -99,7 +99,7 @@ class Handler(BaseHTTPRequestHandler):
                 return self.response(201, STORE.demo())
             if path == '/api/tasks':
                 return self.response(201, STORE.create_task(data))
-            match = re.fullmatch(r'/api/tasks/(task_[a-f0-9]{12})/(import|confirm|repurchase|preferences)', path)
+            match = re.fullmatch(r'/api/tasks/(task_[a-f0-9]{12})/(import|confirm|repurchase|preferences|workflow)', path)
             if match:
                 task_id, action = match.groups()
                 if action == 'import':
@@ -108,6 +108,8 @@ class Handler(BaseHTTPRequestHandler):
                     return self.response(200, STORE.confirm(task_id, data.get('candidateId'), data.get('decision')))
                 if action == 'preferences':
                     return self.response(200, STORE.preferences(task_id, data))
+                if action == 'workflow':
+                    return self.response(200, STORE.workflow(task_id, data))
                 return self.response(201, STORE.repurchase(task_id))
             match = re.fullmatch(r'/api/tasks/(task_[a-f0-9]{12})/candidates/(item_[a-f0-9]{12})', path)
             if match:

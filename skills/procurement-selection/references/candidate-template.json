@@ -17,11 +17,24 @@
       "sales": null,
       "dispatchDays": null,
       "evidence": {
-        "spec": "", "price": "", "shipping": "", "moq": "",
-        "review": "", "sales": "", "dispatch": ""
+        "spec": "",
+        "price": "",
+        "shipping": "",
+        "moq": "",
+        "review": "",
+        "sales": "",
+        "dispatch": ""
       },
-      "activity": {"status":"unknown","startsAt":"","benefit":"","conditions":"","evidence":""},
-      "reply": ""
+      "activity": {
+        "status": "unknown",
+        "startsAt": "",
+        "benefit": "",
+        "conditions": "",
+        "evidence": ""
+      },
+      "reply": "",
+      "sourceMethod": "unknown",
+      "sourceEvidence": ""
     }
   ]
 }

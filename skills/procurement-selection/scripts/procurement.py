@@ -15,10 +15,10 @@ def main():
     commands = parser.add_subparsers(dest='command', required=True)
     commands.add_parser('list')
     commands.add_parser('demo')
-    for command in ('task','inquiries','image','import','update','preferences','confirm','repurchase','export'):
+    for command in ('task','inquiries','image','import','update','preferences','confirm','repurchase','export','workflow'):
         sub = commands.add_parser(command)
         sub.add_argument('--task', required=True, help='真实采购单ID')
-        if command in ('import','update','preferences'):
+        if command in ('import','update','preferences','workflow'):
             sub.add_argument('--file', required=True, help='UTF-8 JSON文件路径')
         if command in ('update','confirm'):
             sub.add_argument('--candidate', required=True)
@@ -70,6 +70,8 @@ def main():
             result = request(path+'/candidates/'+urllib.parse.quote(options.candidate,safe=''),file_data())
         elif command == 'preferences':
             result = request(path+'/preferences',file_data())
+        elif command == 'workflow':
+            result = request(path+'/workflow',file_data())
         elif command == 'confirm':
             result = request(path+'/confirm',{'candidateId':options.candidate,'decision':options.decision})
         elif command == 'repurchase':

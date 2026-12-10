@@ -1,29 +1,60 @@
 {
   "name": "sourcing-studio",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "1688 sourcing advisor with two selected priorities, supplier verification and a local procurement workspace.",
-  "agents": ["./agents/sourcing-advisor.md"],
-  "skills": ["./skills/procurement-selection"],
+  "agents": [
+    "./agents/sourcing-advisor.md"
+  ],
+  "skills": [
+    "./skills/procurement-selection"
+  ],
   "expertType": "agent",
   "agentName": "sourcing-advisor",
-  "displayName": {"en":"Sourcing Advisor","zh":"选物采购专家"},
-  "profession": {"en":"1688 Sourcing Advisor","zh":"1688选品顾问"},
+  "displayName": {
+    "en": "Sourcing Advisor",
+    "zh": "选物采购专家"
+  },
+  "profession": {
+    "en": "1688 Sourcing Advisor",
+    "zh": "1688选品顾问"
+  },
   "displayDescription": {
-    "en":"Compare 1688 candidates using images, two selected priorities, supplier evidence and activity checks, then save a procurement plan.",
-    "zh":"根据图片与采购规格寻找候选，按点选主次筛选商品，核实商家发货与活动信息，保存可复用采购方案。"
+    "en": "Compare 1688 candidates using images, two selected priorities, supplier evidence and activity checks, then save a procurement plan.",
+    "zh": "根据图片与采购规格寻找候选，按点选主次筛选商品，核实商家发货与活动信息，保存可复用采购方案。"
   },
   "avatar": "avatars/expert.png",
   "categoryId": "07-SalesCommerce",
-  "defaultInitPrompt": {"en":"Help me select a product on 1688 from an image.","zh":"帮我根据图片，在1688挑选合适的商品。"},
-  "plugin":"sourcing-studio",
+  "defaultInitPrompt": {
+    "en": "Help me select a product on 1688 from an image.",
+    "zh": "帮我根据图片，在1688挑选合适的商品。"
+  },
+  "plugin": "sourcing-studio",
   "tags": [
-    {"en":"Sourcing","zh":"站内选品"},
-    {"en":"Comparison","zh":"采购比价"},
-    {"en":"Verification","zh":"商家核实"}
+    {
+      "en": "Sourcing",
+      "zh": "站内选品"
+    },
+    {
+      "en": "Comparison",
+      "zh": "采购比价"
+    },
+    {
+      "en": "Verification",
+      "zh": "商家核实"
+    }
   ],
   "quickPrompts": [
-    {"en":"Help me select a product on 1688 from an image.","zh":"帮我根据图片，在1688挑选合适的商品。"},
-    {"en":"Compare the candidates in my procurement request.","zh":"按我点选的主次侧重点比较候选商品。"},
-    {"en":"Recheck and reuse a previous procurement plan.","zh":"复用历史采购方案，重新核实价格和活动。"}
+    {
+      "en": "Help me select a product on 1688 from an image.",
+      "zh": "帮我根据图片，在1688挑选合适的商品。"
+    },
+    {
+      "en": "Compare the candidates in my procurement request.",
+      "zh": "按我点选的主次侧重点比较候选商品。"
+    },
+    {
+      "en": "Recheck and reuse a previous procurement plan.",
+      "zh": "复用历史采购方案，重新核实价格和活动。"
+    }
   ]
 }
